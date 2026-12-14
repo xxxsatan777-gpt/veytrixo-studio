@@ -27,7 +27,7 @@ aside{margin-top:64px;border-top:1px solid #bed0bf;padding-top:30px;display:grid
 h2{font-size:20px;margin:0 0 8px;letter-spacing:-.025em}
 footer{padding-bottom:38px;font-size:15px}
 @media(max-width:750px){section,aside{display:block}figure{margin-top:36px}aside{margin-top:38px}main{padding-bottom:24px}header{font-size:14px}strong{font-size:22px}}
-</style>
+details{margin-top:24px}summary{cursor:pointer;color:#124e44;font-weight:650}fieldset{margin:18px 0;padding:16px;border:1px solid #aebfb4}fieldset label{display:block;margin:.6em 0}fieldset input{font:inherit;width:100%;padding:.4em;box-sizing:border-box}button{font:inherit;cursor:pointer}#worksheet h2{margin-top:1em}@media print{header,main>section,aside,footer,#worksheet>summary,#worksheet button,#worksheet .screen-only{display:none}main,#worksheet{padding:0;margin:0}fieldset{break-inside:avoid}fieldset input{border:none;border-bottom:1px solid #777;background:white;color:black}}</style>
 </head>
 <body>
 <header><strong>RoomPair</strong><span>Android field test</span></header>
@@ -47,6 +47,13 @@ footer{padding-bottom:38px;font-size:15px}
 <div><h2>Which visit was it?</h2><p>Search by property and date to pull up that day’s photos and notes. For the next clean, reuse the same room list and take fresh photos.</p></div>
 <div><h2>Try it on one clean</h2><p>Tell us how you find photos when a client asks about a past clean. We’ll reply with instructions for the free Android test. Your job photos stay on your Android phone until you choose to share them.</p></div>
 </aside>
+<details id="worksheet"><summary>Free printable repeat-visit shot list</summary>
+<h2>Repeat-visit shot list</h2><p class="screen-only">Type in the fields or print a blank sheet. Entries stay in this tab. The printed copy includes your crew instructions.</p>
+<fieldset><legend>Visit</legend><label>Property or unit<input autocomplete="off"></label><label>Visit date<input type="date"></label></fieldset>
+<fieldset><legend>Photo 1</legend><label>Room and surface<input autocomplete="off"></label><label>What should the photo show?<input autocomplete="off"></label><label>Crew instruction for the next visit<input autocomplete="off"></label></fieldset>
+<fieldset><legend>Photo 2</legend><label>Room and surface<input autocomplete="off"></label><label>What should the photo show?<input autocomplete="off"></label><label>Crew instruction for the next visit<input autocomplete="off"></label></fieldset>
+<fieldset><legend>Photo 3</legend><label>Room and surface<input autocomplete="off"></label><label>What should the photo show?<input autocomplete="off"></label><label>Crew instruction for the next visit<input autocomplete="off"></label></fieldset>
+<button type="button" onclick="window.print()">Print crew copy</button></details>
 </main>
 <footer><span>Veytrixo Studio</span><a href="mailto:veytrixo.support@gmail.com">veytrixo.support@gmail.com</a></footer>
 </body></html>
